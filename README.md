@@ -165,8 +165,6 @@ https://huggingface.co/spaces/camogabo/RAG_allergic_rhinitis
 
 ## Pantalla principal
 
-Agregar captura aquí.
-
 ```markdown
 ![Pantalla principal](screenshots/home.png)
 ```
@@ -174,8 +172,6 @@ Agregar captura aquí.
 ---
 
 ## Ejemplo de respuesta del sistema
-
-Agregar captura aquí.
 
 ```markdown
 ![Respuesta del sistema](screenshots/response.png)
@@ -216,5 +212,5 @@ Esta herramienta tiene fines educativos y no sustituye:
 
 # Autor
 
-Gabo Castellanos  
+Gabriel Castellanos Morales
 Proyecto académico — Maestría en Inteligencia Artificial
