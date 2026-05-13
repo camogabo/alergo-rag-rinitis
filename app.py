@@ -294,7 +294,7 @@ with gr.Blocks(css=custom_css, title="AlergoRAG - Rinitis Alérgica") as demo:
 
     <p id="subtitulo">
         Sistema RAG para residentes de Alergia e Inmunología Clínica.
-        Responde en español usando documentos médicos como fuente.
+        Responde en español usando documentos médicos en inglés como fuente.
     </p>
     """)
 
