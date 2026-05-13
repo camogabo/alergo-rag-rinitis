@@ -76,6 +76,9 @@ alergo-rag-rinitis/
 ├── app.py
 ├── requirements.txt
 ├── README.md
+├── screenshots/
+│   ├── home.png
+│   └── response.png
 └── docs/
     ├── archivo1.pdf
     ├── archivo2.pdf
